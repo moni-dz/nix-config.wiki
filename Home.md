@@ -1,1 +1,1 @@
-Welcome to the nix-config wiki!
+Welcome to my configuration's wiki page.
