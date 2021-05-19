@@ -1,5 +1,3 @@
-# Adding new overlays
-
 Overlays provide a way to extend and modify the Nixpkgs package set.
 
 Say you wanted the latest version of [`picom`](https://github.com/yshui/picom) from the `next` branch, you would use an overlay to modify the existing definition of `picom` to point to the `next` branch.
